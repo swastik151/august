@@ -439,3 +439,32 @@ img { max-width: 100%; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .js-ready .reveal:not(.is-visible) { opacity: 1; transform: none; filter: none; }
 }
+.svg-library {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.experience-card__icon svg,
+.stat-card__icon svg,
+.event-art__emoji svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: #9ceaff;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 8px rgba(75,205,255,.5));
+  transition: .3s ease;
+}
+
+.experience-card:hover .experience-card__icon svg {
+  transform: scale(1.15) rotate(-5deg);
+}
+
+.event-art__emoji svg {
+  width: 54px;
+  height: 54px;
+}
