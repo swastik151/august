@@ -428,3 +428,4 @@ if (year) {
 }
 
 console.log('❄ August Winter Edition loaded successfully!');
+document.documentElement.classList.add('js-ready');
